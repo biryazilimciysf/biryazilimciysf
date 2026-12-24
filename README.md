@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on ML , AI , Game Development, Web and App Development
 - 📫 How to reach me 
 - ysferdgn1453@gmail.com  
-- yusuferdoganofficial.com
+- www.yusuferdoganofficial.com
 
 <!---
 biryazilimciysf/biryazilimciysf is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
